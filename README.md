@@ -58,5 +58,5 @@ Currently:
 * Location: Surakarta, Indonesia
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CahyaDwiSaputra&theme=github-dark-blue&hide_border=true&border_radius=8&card_width=500" alt="GitHub Streak" height="150" />
+  <img src="https://streak-stats.demolab.com?user=CahyaDwiSaputra&theme=dark&hide_border=true&border_radius=8&card_width=500&exclude_days=Sun" alt="GitHub Streak" height="150" />
 </p>
