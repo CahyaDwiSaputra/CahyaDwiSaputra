@@ -7,7 +7,7 @@
 Informatics student at Universitas Sebelas Maret (UNS), Surakarta. Working on backend architectures, industrial vehicle telematics, and edge microcontrollers.
 
 Currently:
-* Building mining fleet telematics (CMSV6 gateway, dual-channel MDVR live streaming, haul road GPS stationing, geofence spatial zone dispatch, AI face recognition) at **PT HPU**.
+* Building mining fleet telematics (CMSV6 gateway, dual-channel MDVR live streaming, haul road GPS stationing, geofence spatial zone dispatch, AI face & drowsiness detection) at **PT HPU**.
 * Maintaining **cuan.in**, an automated escrow payment vault for Indonesian MSMEs with Midtrans QRIS and Iris disbursements.
 * Developing microclimate monitoring and misting automation firmware on **ESP32** and **Arduino** for smart agriculture (**GrowMatic**).
 
